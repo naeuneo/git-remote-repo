@@ -1,0 +1,6 @@
+[집에서 복습중]
+
+git push : github에 local 내용 올리기
+
+clone : github 저장소 내용을 복제해 local로 가져오기
+
